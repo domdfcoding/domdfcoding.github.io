@@ -85,3 +85,7 @@ Forensic gunshot residue researcher turned software developer and purveyor of Ch
     </a>
   </div>
 </div>
+
+<div class="row">
+  <iframe allowtransparency="true" width="927" height="325" scrolling="no" frameborder="no" src="https://widgets.folksy.com/shops/311597/5/1/shop"></iframe>
+</div>
