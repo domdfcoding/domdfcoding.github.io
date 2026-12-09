@@ -86,6 +86,8 @@ Forensic gunshot residue researcher turned software developer and purveyor of Ch
   </div>
 </div>
 
+I also sell christmas ornaments on [Folksy](https://folksy.com/shops/madebyuncledom) and new and used LEGO bricks on [Brick Owl](https://uncledom.brickowl.com/).
+
 <div class="row">
   <iframe allowtransparency="true" width="927" height="325" scrolling="no" frameborder="no" src="https://widgets.folksy.com/shops/311597/5/1/shop"></iframe>
 </div>
